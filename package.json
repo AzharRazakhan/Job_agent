@@ -1,0 +1,32 @@
+{
+  "name": "job-agent",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "rescore": "node index.js --rescore-skipped",
+    "discover": "node index.js --discover-only",
+    "retry-failed": "node index.js --retry-failed",
+    "import-linkedin": "node import-linkedin.js",
+    "assistant": "node assistant.js",
+    "assistant:once": "node assistant.js --once",
+    "assistant:check": "node check-assistant.js",
+    "assistant:start": "node assistant-control.js start",
+    "assistant:stop": "node assistant-control.js stop",
+    "assistant:status": "node assistant-control.js status",
+    "linkedin:login": "node linkedin-browser.js --login",
+    "linkedin:preview": "node linkedin-preview.js",
+    "mail:verify": "node verify-mail.js",
+    "easy-apply:preview": "node easy-apply-preview.js",
+    "easy-apply:queue": "node easy-apply-queue.js",
+    "easy-apply:open": "node easy-apply-queue.js",
+    "setup": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "better-sqlite3": "^11.0.0",
+    "dotenv": "^16.4.5",
+    "nodemailer": "^10.6.1",
+    "playwright": "^1.48.0"
+  }
+}

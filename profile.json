@@ -1,0 +1,139 @@
+{
+  "firstName": "Azhar",
+  "lastName": "Khan",
+  "email": "azharrazakhan@gmail.com",
+  "phone": "+919826108734",
+  "location": "Indore, Madhya Pradesh, India",
+  "linkedin": "azharrazakhan",
+  "github": "https://github.com/AzharRazakhan",
+  "resumePath": "./data/AZHAR_KHAN_FSD.pdf",
+  "professionalTitle": "Full Stack Developer",
+  "summary": "Full Stack Developer with 4+ years of professional experience building and maintaining scalable web and mobile applications using Angular, React.js, Node.js, Express.js, JavaScript, TypeScript, Ionic, and REST APIs. Experienced in frontend development, backend API integration, authentication, MySQL, Sequelize ORM, MongoDB, responsive UI development, debugging, and production issue resolution. Available to join immediately and open to relocation.",
+  "skills": [
+    "Angular",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "JavaScript",
+    "TypeScript",
+    "Ionic",
+    "HTML5",
+    "CSS3",
+    "Bootstrap",
+    "PrimeNG",
+    "RxJS",
+    "REST API Development",
+    "MySQL",
+    "MongoDB",
+    "Sequelize ORM",
+    "Git",
+    "GitHub",
+    "Capacitor"
+  ],
+  "targetRoles": [
+    "Full Stack Developer",
+    "Software Developer",
+    "Angular Developer",
+    "Frontend Developer",
+    "Node.js Developer",
+    "Backend Developer",
+    "MEAN Stack Developer",
+    "MERN Stack Developer",
+    "React Developer"
+  ],
+  "targetLocations": [
+    "Remote",
+    "India",
+    "Indore",
+    "Bangalore",
+    "Hyderabad",
+    "Pune",
+    "Mumbai",
+    "Chennai",
+    "Jaipur",
+    "Surat",
+    "Delhi NCR",
+    "Kochi",
+    "Kolkata",
+    "Ahmedabad"
+  ],
+  "workPreferences": {
+    "employmentType": "Full-time",
+    "workModes": [
+      "Remote",
+      "Hybrid",
+      "On-site"
+    ],
+    "openToRelocation": true,
+    "immediateJoiner": true,
+    "availableForInterview": true
+  },
+  "facts": {
+    "yearsOfExperience": "4+",
+    "noticePeriod": "Immediate",
+    "lastWorkingDay": "2026-10-31",
+    "lastEmployer": "City Jobs",
+    "currentCTC": "4.2 LPA",
+    "lastDrawnInHandSalary": "35000 INR/month",
+    "expectedCTC": "7 LPA",
+    "salaryNegotiable": true,
+    "highestQualification": "B.E.",
+    "graduationYear": 2019,
+    "workAuthorization": "Authorized to work in India",
+    "requiresSponsorship": false
+  },
+  "projects": [
+    {
+      "name": "Jain Shadi Milan",
+      "type": "Matrimonial Web and Mobile Platform",
+      "technologies": [
+        "Angular",
+        "Ionic",
+        "Node.js",
+        "Express.js",
+        "MySQL",
+        "Sequelize"
+      ],
+      "contributions": [
+        "Chat system and REST API integration",
+        "User profile management",
+        "Advanced search and filtering",
+        "Subscription and package management",
+        "Admin dashboard features",
+        "Authentication and access restrictions",
+        "Production debugging and bug fixes"
+      ]
+    },
+    {
+      "name": "Hindu Shadi Connect",
+      "type": "Matrimonial Web and Mobile Platform",
+      "technologies": [
+        "Angular",
+        "Ionic",
+        "Node.js",
+        "Express.js",
+        "MySQL"
+      ],
+      "contributions": [
+        "Frontend feature development",
+        "Chat functionality and API integration",
+        "Profile and account management",
+        "User interaction features",
+        "Admin dashboard integration",
+        "Performance improvements and bug fixes"
+      ]
+    }
+  ],
+  "companies": {
+    "greenhouse": [
+      "gitlab",
+      "rubrik",
+      "netskope",
+      "zscaler",
+      "okta"
+    ],
+    "lever": [
+      "cred"
+    ]
+  }
+}
